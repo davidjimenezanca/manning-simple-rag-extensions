@@ -1,0 +1,78 @@
+{
+  "source": "Wikipedia: 2023 Cricket World Cup (top-4 MMR chunks retrieved from CWC_index)",
+  "inspired_by": "A Simple Guide to Retrieval Augmented Generation by Abhinav Kimothi (Manning Publications, Chapter 5, Section 5.5)",
+  "questions": [
+    {
+      "id": "Q1",
+      "topic": "Tournament Champion & Title Count",
+      "question": "Who won the world cup and how many titles had they won?",
+      "reference": "Australia won the 2023 Cricket World Cup final on 19 November at the Narendra Modi Stadium in Ahmedabad by six wickets, winning their sixth Cricket World Cup title.",
+      "retrieved_chunks": [
+        "See also\nList of Cricket World Cup finals",
+        "New Zealand won by 149 runs M. A. Chidambaram Stadium , Chennai",
+        "The tournament was contested by ten national teams, maintaining the same format used in 2019 . After six weeks of round-robin matches, India , South Africa , Australia , and New Zealand finished as the top four and qualified for the knockout stage. In the knockout stage, India and Australia beat New Zealand and South Africa, respectively, to advance to the final, played on 19 November at the Narendra Modi Stadium in Ahmedabad . Australia beat India in the final by six wickets, winning their sixth Cricket World Cup title.",
+        "v\nt\ne\nCricket World Cup\nInternational Cricket Council\nTournaments\nEngland 1975\nEngland 1979\nEngland / Wales 1983\nIndia / Pakistan 1987\nAustralia / New Zealand 1992\nPakistan / India / Sri Lanka 1996\nEngland / Scotland / Wales / Ireland / Netherlands 1999\nSouth Africa / Zimbabwe / Kenya 2003\nWest Indies 2007\nIndia / Sri Lanka / Bangladesh 2011\nAustralia / New Zealand 2015\nEngland / Wales 2019\nIndia 2023\nSouth Africa / Zimbabwe / Namibia 2027\nFinals\n1975\n1979\n1983\n1987\n1992\n1996\n1999\n2003\n2007\n2011\n2015\n2019\n2023\nSquads\n1975\n1979\n1983\n1987\n1992\n1996\n1999\n2003\n2007\n2011\n2015\n2019\n2023\nQualification\n1975\n1979\n1983\n1987\n1992\n1996\n1999\n2003\n2007\n2011\n2015\n2019\n2023\n2027\nAwards\nFormat\nHistory\nWinners\nRecords\nCenturies\nFive-wicket hauls\nTeams\nTrophy"
+      ]
+    },
+    {
+      "id": "Q2",
+      "topic": "Virat Kohli ODI Milestone",
+      "question": "What was Virat Kohli's achievement in the Cup?",
+      "reference": "Virat Kohli surpassed Ricky Ponting to become the third-highest run-scorer ever in ODIs, scoring 117 off 113 balls against New Zealand.",
+      "retrieved_chunks": [
+        "Final\n9\nStatistics\nToggle Statistics subsection\n9.1\nMost runs\n9.2\nMost wickets\n9.3\nTeam of the tournament\n10\nBroadcasting\n11\nSee also\n12\nReferences\n13\nExternal links\nToggle the table of contents",
+        "Virat Kohli surpassed Ricky Ponting to become the 3rd highest run scorer ever in ODIs .\nIndia overtook New Zealand's 393 in 2015 for the highest total in a World Cup knockout stage match (397).\nAs a result of this match, India qualified for the finals of the World Cup for the fourth time, after 1983, 2003, and 2011.\nTrent Boult & Tim Southee (NZ) played in his last ODI.\nSemi-final 2",
+        "India 397/4 (50 overs)\nv\nNew Zealand 327 (48.5 overs)\nVirat Kohli 117 (113) Tim Southee 3/100 (10 overs)\nDaryl Mitchell 134 (119) Mohammed Shami 7/57 (9.5 overs)",
+        "Wickets\nPlayer\nTeam\n24\nMohammed Shami\nIndia\n23\nAdam Zampa\nAustralia\n21\nDilshan Madushanka\nSri Lanka\n20\nJasprit Bumrah\nIndia\n20\nGerald Coetzee\nSouth Africa\nSource: ESPNcricinfo\nTeam of the tournament"
+      ]
+    },
+    {
+      "id": "Q3",
+      "topic": "Leading Wicket-Taker (Leaderboard Table)",
+      "question": "Who finished as the leading wicket-taker of the 2023 Cricket World Cup and how many wickets did he take?",
+      "reference": "Mohammed Shami of India was the leading wicket-taker of the 2023 Cricket World Cup with 24 wickets.",
+      "retrieved_chunks": [
+        "Wickets\nPlayer\nTeam\n24\nMohammed Shami\nIndia\n23\nAdam Zampa\nAustralia\n21\nDilshan Madushanka\nSri Lanka\n20\nJasprit Bumrah\nIndia\n20\nGerald Coetzee\nSouth Africa\nSource: ESPNcricinfo\nTeam of the tournament",
+        "Statistics\nMain article: 2023 Cricket World Cup statistics\nMost runs",
+        "The ICC announced its team of the tournament on 21 November 2023, with Virat Kohli being named as player of the tournament , and Rohit Sharma as captain of the team.",
+        "Runs\nPlayer\nTeam\n765\nVirat Kohli\nIndia\n597\nRohit Sharma\nIndia\n594\nQuinton de Kock\nSouth Africa\n578\nRachin Ravindra\nNew Zealand\n552\nDaryl Mitchell\nNew Zealand\nSource: ESPNcricinfo\nMost wickets"
+      ]
+    },
+    {
+      "id": "Q4",
+      "topic": "Squad Finalization Deadline",
+      "question": "What was the deadline for teams to finalize their 15-player squads for the 2023 Cricket World Cup?",
+      "reference": "All teams were required to finalize their 15-player squads prior to 28 September 2023, with any replacements after that date requiring ICC approval.",
+      "retrieved_chunks": [
+        "Squads\nMain article: 2023 Cricket World Cup squads",
+        "All teams were asked to finalise their 15-player squads prior to 28 September, with any replacements after this date requiring approval from the ICC. All squads were announced by 26 September 2023. The oldest player of the tournament was Dutch player Wesley Barresi , who was 39 years old, while the youngest was Afghan spinner Noor Ahmad , who was 18.",
+        "The ICC announced the World Cup schedule on 27 June 2023 at an event in Mumbai with a countdown of 100 days to the opening match of the World Cup on 5 October. The group stage started with the match between the finalists of the 2019 Cricket World Cup , New Zealand and England , at Narendra Modi Stadium . On 9 August 2023, nine fixtures, including the match between India and Pakistan, were rescheduled by the ICC. The top seven teams in the tournament, excluding Pakistan who qualify automatically as host, qualified for the 2025 ICC Champions Trophy .\nPoints table\n.mw-parser-output .sports-table-notes{font-size:90%;margin-bottom:0.5em}",
+        "Match officials for the 2023 Cricket World Cup were selected by the International Cricket Council (ICC) umpire selection panel, headed by Sean Easey, the ICC's senior manager for umpires and referees. The panel selected 12 umpires to officiate at the tournament: three from Australia, four from England, four from Asia (one each from Bangladesh, India, Pakistan and Sri Lanka), two each from New Zealand and South Africa and one from the West Indies. It also selected four match referees for the event."
+      ]
+    },
+    {
+      "id": "Q5",
+      "topic": "Semi-Finalists & Semi-Final Winners (Partial Context)",
+      "question": "Which four teams qualified for the knockout stage of the 2023 Cricket World Cup, and who beat whom in the semi-finals?",
+      "reference": "India, South Africa, Australia, and New Zealand qualified for the semi-finals (per the standings table in Chunk 3). Note: the retrieved chunks do NOT state who beat whom in the semi-finals.",
+      "retrieved_chunks": [
+        "Group stage\nMain article: 2023 Cricket World Cup group stage",
+        "Other than India, who qualified as hosts, all teams had to qualify for the tournament through the 2023 Cricket World Cup qualification process. Afghanistan, Australia, Bangladesh, England, New Zealand, Pakistan and South Africa qualified via the ICC Cricket World Cup Super League , with the Netherlands and Sri Lanka securing the final two places via the 2023 Cricket World Cup Qualifier in Zimbabwe during June and July 2023.",
+        "v\nt\ne\nPld\nW\nL\nT\nNR\nPts\nNRR\nQualification\n1\nIndia (H, R)\n9\n9\n0\n0\n0\n18\n2.570\nAdvanced to the semi-finals and qualified for the 2025 ICC Champions Trophy\n2\nSouth Africa\n9\n7\n2\n0\n0\n14\n1.261\n3\nAustralia (C)\n9\n7\n2\n0\n0\n14\n0.841\n4\nNew Zealand\n9\n5\n4\n0\n0\n10\n0.743\n5\nPakistan\n9\n4\n5\n0\n0\n8\n−0.199\nQualified for the 2025 ICC Champions Trophy\n6\nAfghanistan\n9\n4\n5\n0\n0\n8\n−0.336\n7\nEngland\n9\n3\n6\n0\n0\n6\n−0.572\n8\nBangladesh\n9\n2\n7\n0\n0\n4\n−1.087\n9\nSri Lanka\n9\n2\n7\n0\n0\n4\n−1.419\n10\nNetherlands\n9\n2\n7\n0\n0\n4\n−1.825\nSource: ESPNcricinfo (C) Champions; (H) Host; (R) Runners-up\nResults",
+        "South Africa became the second team to qualify for the semi-finals after Pakistan defeated New Zealand on 4 November, with Australia becoming the third team to qualify after defeating Afghanistan on 7 November. New Zealand confirmed their berth as the fourth team after Pakistan lost their final match against England . All knockout matches had a reserve day.\nBracket"
+      ]
+    },
+    {
+      "id": "Q6",
+      "topic": "Attendance & Final Viewership",
+      "question": "How many total spectators attended the 2023 Cricket World Cup, and what viewership numbers did the final draw in India?",
+      "reference": "A total of 1,250,307 spectators attended the matches; the tournament drew 518 million TV viewers in India overall, while the final peaked at 59 million concurrent streaming viewers in India (and ~300 million viewers worldwide).",
+      "retrieved_chunks": [
+        "A total of 1,250,307 spectators attended the matches, the highest number in any Cricket World Cup to date. The tournament set viewership records in India, drawing 518 million viewers, with a peak of 59 million streaming viewers during the final, which alone recorded a record-breaking global audience of about 300 million viewers worldwide.",
+        "Mumbai\nKolkata\nBangalore\nPune\nNew Delhi\nHyderabad\nChennai\nAhmedabad\nDharamshala\nLucknow\n2023 Cricket World Cup venues",
+        "1 2\nStrauss, Will (26 September 2023). \"Cricket World Cup 2023: ICC TV to produce vertical feed of all matches in India\" . SVG Europe . Archived from the original on 7 October 2023 . Retrieved 6 October 2023 .\n↑\nBanerjee, Krishnendu (4 October 2023). \"World Cup LIVE Streaming in 9 languages with 120 commentators on Disney+ Hotstar\" . Inside Sport . Archived from the original on 3 October 2023 . Retrieved 4 October 2023 .\n1 2\nPennington, Adrian. \"Behind the ICC Men's Cricket World Cup 2023 innovations with vertical video feed plus ball and player tracking\" . SVG Europe . Retrieved 15 February 2024 .\n↑\nICC (27 December 2023). \"Biggest Cricket World Cup ever smashes Broadcast and Digital records\" . International Cricket Council . Retrieved 15 February 2024 .",
+        "The ICC projected that global live viewing minutes of the tournament had increased by 17% over 2019. In India, Broadcast Audience Research Council (BARC) ratings reported that the tournament was seen on linear television by 518 million people in India, and Disney reported that streams peaked at 59 million concurrent viewers on Hotstar—both setting new records."
+      ]
+    }
+  ]
+}
